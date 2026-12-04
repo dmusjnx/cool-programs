@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://bbdj0tpauyw4g"]
+
+[ext_resource type="Script" uid="uid://bhhxk3rofwkbe" path="res://practise.gd" id="1_ucop1"]
+[ext_resource type="Texture2D" uid="uid://do20igvtam7jt" path="res://bobo.png" id="2_thg5k"]
+
+[node name="Marker" type="Node2D" unique_id=1652041374]
+script = ExtResource("1_ucop1")
+
+[node name="Bobo" type="Sprite2D" parent="." unique_id=1401703710]
+z_index = 1
+position = Vector2(47, 47)
+texture = ExtResource("2_thg5k")

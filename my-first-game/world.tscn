@@ -1,0 +1,113 @@
+[gd_scene format=4 uid="uid://dpilnbqmrxf0y"]
+
+[ext_resource type="Texture2D" uid="uid://baxgtmisv5vbh" path="res://floor_piece.png" id="2_aqk2v"]
+[ext_resource type="Texture2D" uid="uid://c6dnqo3vm4xr5" path="res://wall.png" id="3_036b0"]
+[ext_resource type="PackedScene" uid="uid://bbdj0tpauyw4g" path="res://practise.tscn" id="4_aqk2v"]
+[ext_resource type="Texture2D" uid="uid://dinfhxy0foasl" path="res://wall_corner.png" id="4_dwbse"]
+[ext_resource type="Texture2D" uid="uid://cixiyk3576sn" path="res://gift.png" id="5_036b0"]
+[ext_resource type="Texture2D" uid="uid://7hxb4frhgirh" path="res://20261006_161437.jpg" id="6_dwbse"]
+[ext_resource type="Texture2D" uid="uid://b3trgrje7eghx" path="res://IMG_20260704_211325_487.jpg" id="7_ioo17"]
+[ext_resource type="Texture2D" uid="uid://b2v8suphfrwok" path="res://IMG_20260704_161509.jpg" id="8_wse8f"]
+[ext_resource type="Texture2D" uid="uid://dwg3k6g6gp8ad" path="res://IMG_20260704_211324_752.jpg" id="9_ic0uy"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_pkg7o"]
+texture = ExtResource("2_aqk2v")
+0:0/0 = 0
+
+[sub_resource type="TileSet" id="TileSet_0h8m8"]
+sources/0 = SubResource("TileSetAtlasSource_pkg7o")
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_gbfbk"]
+texture = ExtResource("3_036b0")
+0:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_ioo17"]
+texture = ExtResource("4_dwbse")
+0:0/0 = 0
+
+[sub_resource type="TileSet" id="TileSet_sybl7"]
+sources/0 = SubResource("TileSetAtlasSource_gbfbk")
+sources/1 = SubResource("TileSetAtlasSource_ioo17")
+
+[node name="World" type="Node2D" unique_id=1845093033]
+texture_filter = 1
+
+[node name="floor" type="TileMapLayer" parent="." unique_id=1942747380]
+z_index = -1
+position = Vector2(24, 7)
+tile_map_data = PackedByteArray("AAD//wAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAD//wEAAAAAAAAAAAD//wIAAAAAAAAAAAD//wMAAAAAAAAAAAABAAIAAAAAAAAAAAABAAEAAAAAAAAAAAACAAEAAAAAAAAAAAACAAIAAAAAAAAAAAACAAMAAAAAAAAAAAABAAMAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAAMAAAAAAAAAAAACAAAAAAAAAAAAAAADAAAAAAAAAAAAAAADAAEAAAAAAAAAAAADAAIAAAAAAAAAAAADAAMAAAAAAAAAAAADAAQAAAAAAAAAAAACAAQAAAAAAAAAAAABAAQAAAAAAAAAAAAAAAQAAAAAAAAAAAD//wQAAAAAAAAAAAA=")
+tile_set = SubResource("TileSet_0h8m8")
+
+[node name="walls" type="TileMapLayer" parent="." unique_id=597107967]
+position = Vector2(8, 8)
+tile_map_data = PackedByteArray("AAAFAAAAAAAAAAAAAAAFAAEAAAAAAAAAAAAFAAIAAAAAAAAAAAAFAAMAAAAAAAAAAAAFAAQAAAAAAAAAAAD//wQAAAAAAAAAADD//wMAAAAAAAAAADD//wIAAAAAAAAAADD//wEAAAAAAAAAADD//wAAAAAAAAAAADAAAP//AAAAAAAAAGABAP//AAAAAAAAAGACAP//AAAAAAAAAGADAP//AAAAAAAAAGAEAP//AAAAAAAAAGAAAAUAAAAAAAAAAFABAAUAAAAAAAAAAFADAAUAAAAAAAAAAFAEAAUAAAAAAAAAAFAFAAUAAQAAAAAAAAD//wUAAQAAAAAAAFD/////AQAAAAAAADAFAP//AQAAAAAAAGACAAUAAAAAAAAAAFA=")
+tile_set = SubResource("TileSet_sybl7")
+
+[node name="Marker" parent="." unique_id=1652041374 instance=ExtResource("4_aqk2v")]
+position = Vector2(47, 47)
+
+[node name="GiftBottom" type="Sprite2D" parent="." unique_id=1741682923]
+position = Vector2(48, 79)
+texture = ExtResource("5_036b0")
+
+[node name="GiftTop" type="Sprite2D" parent="." unique_id=448315944]
+position = Vector2(48, 15)
+texture = ExtResource("5_036b0")
+
+[node name="GiftLeft" type="Sprite2D" parent="." unique_id=1450225478]
+position = Vector2(16, 47)
+texture = ExtResource("5_036b0")
+
+[node name="GiftRight" type="Sprite2D" parent="." unique_id=1068757418]
+position = Vector2(80, 47)
+texture = ExtResource("5_036b0")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1358420619]
+position = Vector2(48, 47)
+zoom = Vector2(6, 6)
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=839730407]
+
+[node name="PhotoBottom" type="TextureRect" parent="CanvasLayer" unique_id=106270733]
+visible = false
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("6_dwbse")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="PhotoTop" type="TextureRect" parent="CanvasLayer" unique_id=449835287]
+visible = false
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("7_ioo17")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="PhotoLeft" type="TextureRect" parent="CanvasLayer" unique_id=1360920999]
+visible = false
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("8_wse8f")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="PhotoRight" type="TextureRect" parent="CanvasLayer" unique_id=877795761]
+visible = false
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("9_ic0uy")
+expand_mode = 1
+stretch_mode = 5

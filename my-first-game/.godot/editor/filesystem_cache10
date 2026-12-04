@@ -1,0 +1,17 @@
+78098b89c88a74ebe8c20117b8754620
+::res://::1794584341
+20261006_161437.jpg::CompressedTexture2D::2261893449006166761::1794580939::1794580942::1::::<><><>0<>0<>1ddeb00768c3bb1383bdb65ef5196661<>res://.godot/imported/20261006_161437.jpg-8b5fc4a30f159b823d1e901534732bbe.ctex::
+bobo.png::CompressedTexture2D::8199176620986546885::1794567081::1794567081::1::::<><><>0<>0<>ac1e3eab7f41daf1c6d63c0142dae816<>res://.godot/imported/bobo.png-d59b33d7d63966c324a1f2c18e6c6179.ctex::
+export_presets.cfg::TextFile::-1::1794584003::0::1::::<><><>0<>0<><>::
+floor_piece.png::CompressedTexture2D::2434300247563008893::1794567488::1794568847::1::::<><><>0<>0<>1e761eae46ef2bb022294929f1e2d5be<>res://.godot/imported/floor_piece.png-fc3bb034f51983b185d6ab8df4b76f8e.ctex::
+gift.png::CompressedTexture2D::158304763815434573::1794577252::1794577305::1::::<><><>0<>0<>2b0b433f9481dcf957629a08657e7de4<>res://.godot/imported/gift.png-550eff1e96b072b4be4d606c15c62fff.ctex::
+IMG_20260425_184149_045.jpg::CompressedTexture2D::9035133366787754995::1794580939::1794580939::1::::<><><>0<>0<>329e435c7a8b0f3925812a3054613bce<>res://.godot/imported/IMG_20260425_184149_045.jpg-baa8381d7da2277522a627d19bcdd51c.ctex::
+IMG_20260704_161509.jpg::CompressedTexture2D::4326908273771305014::1794580939::1794580941::1::::<><><>0<>0<>28bb3115092e458dfec4352759cd6e04<>res://.godot/imported/IMG_20260704_161509.jpg-15436dc89348320fbc9da28d53fac5b6.ctex::
+IMG_20260704_211324_752.jpg::CompressedTexture2D::8717522450286709055::1794583539::1794583541::1::::<><><>0<>0<>5fb38c6799185df4d521a98f6e419f54<>res://.godot/imported/IMG_20260704_211324_752.jpg-b38994e58ea0cb249eae7312acb9229f.ctex::
+IMG_20260704_211325_487.jpg::CompressedTexture2D::4391975293550463869::1794580939::1794580943::1::::<><><>0<>0<>235268c9133bb6faaeb38f15335d03ab<>res://.godot/imported/IMG_20260704_211325_487.jpg-424ee54f6997d86f7a18dfca08b301f1.ctex::
+practise.gd::GDScript::2893609079769556814::1794583384::0::1::::<>Node2D<><>0<>0<><>::
+practise.tscn::PackedScene::2463394779519248760::1794579225::0::1::::<><><>0<>0<><>::uid://bhhxk3rofwkbe::::res://practise.gd<>uid://do20igvtam7jt::::res://bobo.png
+wall.png::CompressedTexture2D::6955707326588600324::1794568418::1794569452::1::::<><><>0<>0<>6166a28804296a8f645979096c1a4c09<>res://.godot/imported/wall.png-e3261c66ad83b71f524576fb4f3c7b5b.ctex::
+wall_corner.png::CompressedTexture2D::7747927042762983375::1794569390::1794569444::1::::<><><>0<>0<>76f4d6df6c005a87875edb50207ac2d7<>res://.godot/imported/wall_corner.png-42a242860d991bf888319dc45eb8d6cf.ctex::
+world.tscn::PackedScene::8229300907732536134::1794583556::0::1::::<><><>0<>0<><>::uid://baxgtmisv5vbh::::res://floor_piece.png<>uid://c6dnqo3vm4xr5::::res://wall.png<>uid://bbdj0tpauyw4g::::res://practise.tscn<>uid://dinfhxy0foasl::::res://wall_corner.png<>uid://cixiyk3576sn::::res://gift.png<>uid://7hxb4frhgirh::::res://20261006_161437.jpg<>uid://b3trgrje7eghx::::res://IMG_20260704_211325_487.jpg<>uid://b2v8suphfrwok::::res://IMG_20260704_161509.jpg<>uid://dwg3k6g6gp8ad::::res://IMG_20260704_211324_752.jpg
+::res://Game_for_Inga/::1794584003
